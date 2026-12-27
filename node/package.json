@@ -1,0 +1,1 @@
+{"description":"Defined-risk long-options ballast bot for predicted.gg (Node stdlib only)","engines":{"node":">=22.18"},"name":"northstar-premium-ballast","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","bot:once":"ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}
